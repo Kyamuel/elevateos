@@ -1,0 +1,10 @@
+.git/
+android/
+ios/
+.expo/
+node_modules/
+dist/
+build/
+*.log
+*.tmp
+*.cache
