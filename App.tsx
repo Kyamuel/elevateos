@@ -16,6 +16,9 @@ import { ThemeProvider, useTheme } from './src/theme/ThemeProvider';
 import ErrorBoundary from './src/components/ErrorBoundary';
 import { palettes } from './src/theme/palettes';
 import { Ionicons } from '@expo/vector-icons';
+import { Provider } from 'react-redux';
+import { store } from './src/store';
+import AppNavigator from './src/navigation/AppNavigator';
 
 enableScreens(true);
 
@@ -73,10 +76,12 @@ function RootTabs() {
 export default function App() {
   return (
     <ErrorBoundary>
-      <ThemeProvider>
-        <RootTabs />
+      <Provider store={store}>
+        <ThemeProvider>
+        <AppNavigator />
         <StatusBar style="light" />
-      </ThemeProvider>
+        </ThemeProvider>
+      </Provider>
     </ErrorBoundary>
   );
 }

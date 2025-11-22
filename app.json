@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "HumanOS",
-    "slug": "humanos",
+    "name": "ElevateOS",
+    "slug": "elevateos",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,11 +20,11 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#5A2A82"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.humanos",
+      "package": "com.anonymous.elevateos",
       "versionCode": 1,
       "permissions": [
         "INTERNET",
